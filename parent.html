@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Parent Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo.svg">
+</head>
+<body>
+<div class="container">
+    <header class="header">
+        <img src="logo.svg" alt="School Logo" class="logo">
+        <h1>Smart School Campus Progress Tracker</h1>
+    </header>
+
+    <h1>Parent Dashboard</h1>
+    <p id="userInfo"></p>
+
+    <div class="card">
+        <h2>Child Information</h2>
+        <p><strong>Child Name:</strong> John Doe</p>
+        <p><strong>Child Class:</strong> 2nd Grade</p>
+        <p><strong>Child Section:</strong> A</p>
+    </div>
+
+    <div class="card">
+        <h2>Child Progress</h2>
+        <h3>Attendance</h3>
+        <progress value="90" max="100"></progress>
+        <p style="text-align: center; margin-top: 10px; color: #667eea; font-weight: 600;">90%</p>
+        
+        <h3>Confidence Score</h3>
+        <progress value="85" max="100"></progress>
+        <p style="text-align: center; margin-top: 10px; color: #667eea; font-weight: 600;">85% - High</p>
+    </div>
+
+    <div class="card">
+        <h2>Teacher Remarks</h2>
+        <p>Student is in class 2nd Grade and is performing well in all subjects. Shows great enthusiasm for learning and participates actively in class activities.</p>
+    </div>
+
+<script>
+const urlParams = new URLSearchParams(window.location.search);
+const username = urlParams.get('username');
+document.getElementById('userInfo').textContent = 'Welcome, ' + (username || 'Parent');
+</script>
+</div>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo.svg">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="container">
+    <header class="header">
+        <img src="logo.svg" alt="School Logo" class="logo">
+        <h1>Smart School Campus Progress Tracker</h1>
+    </header>
+    
+    <h1>Student Dashboard</h1>
+    <p id="userInfo"></p>
+
+    <div class="card">
+        <h3>Attendance</h3>
+        <progress value="90" max="100"></progress>
+        <p style="text-align: center; margin-top: 10px; color: #667eea; font-weight: 600;">90%</p>
+    </div>
+    
+    <div class="card">
+        <h3>Confidence Score</h3>
+        <progress value="80" max="100"></progress>
+        <p style="text-align: center; margin-top: 10px; color: #667eea; font-weight: 600;">80%</p>
+    </div>
+    
+    <div class="card">
+        <h3>Marks</h3>
+        <h2 style="color: #667eea; margin-bottom: 15px;">Academic Performance</h2>
+        <canvas id="marksChart"></canvas>
+    </div>
+    
+    <div class="card">
+        <h3>Subject-wise Marks</h3>
+        <ul>
+            <li><span>Mathematics</span> <span style="color: #667eea; font-weight: 700;">90</span></li>
+            <li><span>Science</span> <span style="color: #667eea; font-weight: 700;">85</span></li>
+            <li><span>English</span> <span style="color: #667eea; font-weight: 700;">88</span></li>
+            <li><span>Computer Science</span> <span style="color: #667eea; font-weight: 700;">95</span></li>
+        </ul>
+    </div>
+
+<script src="script.js"></script>
+<script>
+const urlParams = new URLSearchParams(window.location.search);
+const username = urlParams.get('username');
+document.getElementById('userInfo').textContent = 'Welcome, ' + (username || 'Student');
+</script>
+</div>
+</body>
+</html>

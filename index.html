@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Campus Progress Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo.svg">
+</head>
+<body>
+<div class="login-container">
+    <div style="text-align: center; margin-bottom: 20px;">
+        <img src="logo.svg" alt="School Logo" class="logo" style="width: 80px; height: 80px;">
+    </div>
+    <h1>Campus Progress Tracker</h1>
+
+    <select id="role">
+        <option value="">Select Role</option>
+        <option value="admin">Admin</option>
+        <option value="faculty">Faculty</option>
+        <option value="student">Student</option>
+        <option value="parent">Parent</option>
+    </select>
+
+    <input type="text" id="username" placeholder="Username">
+
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="login(event)">Login</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

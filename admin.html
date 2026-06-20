@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="logo.svg">
+</head>
+<body>
+<div class="container">
+    <header class="header">
+        <img src="logo.svg" alt="School Logo" class="logo">
+        <h1>Smart School Campus Progress Tracker</h1>
+    </header>
+
+    <h1>Admin Dashboard</h1>
+    <p id="userInfo"></p>
+
+    <div class="card">
+        <h2>Total Students</h2>
+        <p style="font-size: 48px; color: #667eea; font-weight: 700; text-align: center;">500</p>
+    </div>
+
+    <div class="card">
+        <h2>Total Faculty</h2>
+        <p style="font-size: 48px; color: #667eea; font-weight: 700; text-align: center;">40</p>
+    </div>
+
+    <div class="card">
+        <h2>Attendance Average</h2>
+        <p style="font-size: 48px; color: #667eea; font-weight: 700; text-align: center;">92%</p>
+    </div>
+
+<script>
+const urlParams = new URLSearchParams(window.location.search);
+const username = urlParams.get('username');
+document.getElementById('userInfo').textContent = 'Welcome, ' + (username || 'Admin');
+</script>
+</div>
+</body>
+</html>
